@@ -11,12 +11,12 @@ Byte-for-byte comparison across 5 official builds shows `mpfw.bin` and `criteria
 | Build | Epoch | `hx83108d_xx_hkc_firmware.bin` SHA-256 | Ghidra / ITB |
 |---|---|---|---|
 | `A075FXXU1BYK1` | Epoch 1 (pre-regression) | `5c4bc68d2311075ef672ffea36baa53656942bf29be2e0450033d5f0883317d3` | 224 function bodies, ITB `0xACCC..0xB4CC` |
-| `A075FXXS6CZF6` | Epoch 1 (identical) | `5c4bc68d2311075ef672ffea36baa53656942bf29be2e0450033d5f0883317d3` | binary-identical to BYK1 |
+| `A075FXXS6CZF6` | Epoch 1 (identical) | `5c4bc68d2311075ef672ffea36baa53656942bf29be2e0450033d5f0883317d3` | 224 function bodies, ITB `0xACCC..0xB4CC` |
 | `A075FXXS7CZI1` | Epoch 1 (identical) | `5c4bc68d2311075ef672ffea36baa53656942bf29be2e0450033d5f0883317d3` | 224 function bodies, ITB `0xACCC..0xB4CC` |
 | `A075FXXU7DZJ5` | **Epoch 2 (regression)** | `0cc1c59408b5344ed703006f5b5eabf81581d8928fe1993854be78917868152b` | 224 function bodies, ITB `0xAF48..0xB748` |
-| `A075FXXS7DZK3` | **Epoch 2 (identical)** | `0cc1c59408b5344ed703006f5b5eabf81581d8928fe1993854be78917868152b` | binary-identical to DZJ5 |
+| `A075FXXS7DZK3` | **Epoch 2 (identical)** | `0cc1c59408b5344ed703006f5b5eabf81581d8928fe1993854be78917868152b` | 224 function bodies, ITB `0xAF48..0xB748` |
 
-The function counts refer only to bodies in the supplied C decompilations (224 each); earlier totals 232/227 are unsupported by these files.
+The C decompilations for `CZI1` and `DZJ5` each contain 224 function bodies. ITB is `0xACCC..0xB4CC` for `BYK1`/`CZF6`/`CZI1` and `0xAF48..0xB748` for `DZJ5`/`DZK3`.
 
 ---
 
