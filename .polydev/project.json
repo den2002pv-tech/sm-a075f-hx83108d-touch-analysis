@@ -1,9 +1,0 @@
-{
-  "name": "Проект 1",
-  "templateId": "empty",
-  "agent": {
-    "profile": "heavy",
-    "planApproval": true,
-    "askUser": true
-  }
-}
