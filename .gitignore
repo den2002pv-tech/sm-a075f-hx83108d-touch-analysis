@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.polydev/
+temp_downloads/
+.DS_Store

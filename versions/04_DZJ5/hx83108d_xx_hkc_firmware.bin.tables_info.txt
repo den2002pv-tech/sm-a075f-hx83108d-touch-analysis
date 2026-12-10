@@ -1,0 +1,5 @@
+File: hx83108d_xx_hkc_firmware.bin
+Size: 131072 bytes
+Header (0x0000..0x0728) SHA256: ebe483767f95fae8fc28f3f9677d87e6ebfb53ecaaf034347e38284f08c40b4f
+Detected ITB Range: 0xAF48..0xB748
+Tail/Config (>0xB748) SHA256: aff5cf50e31250b66673f7761688ad8174b69002b7ceb2d4910fb66c6580d4c4
